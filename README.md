@@ -1,91 +1,91 @@
-# ai-biomedical-research-assistant
-AI for Biomedical Research
- ##Summary
 
-The AI Research Assistant for Biomedical Science is a proposed artificial intelligence tool designed to support biomedical researchers in scientific literature analysis, research planning, and evidence-based decision-making.
+# AI Research Assistant for Biomedical Science
 
-The project explores the potential use of Natural Language Processing, Machine Learning, Large Language Models, and Retrieval-Augmented Generation to improve access to scientific knowledge, organize research findings, and support biomedical discovery.
+Building AI course project
 
-The tool is intended for biomedical researchers, university academics, and postgraduate students. It will assist scientific work but will not replace human expertise, critical evaluation, or scientific validation.
-## 1. Project Name
+## Summary
 
-**AI Research Assistant for Biomedical Science**
+The AI Research Assistant for Biomedical Science is a proposed AI-based tool designed to help biomedical researchers analyze scientific literature, organize research findings, identify research gaps, and support evidence-based scientific decision-making.
 
-A proposed artificial intelligence tool designed to support biomedical researchers in scientific literature analysis, research planning, and interpretation of scientific information.
+## Background
 
-## 2. Problem Description
+Biomedical research generates an enormous and continuously growing amount of scientific information. Researchers often spend considerable time searching for publications, comparing results, organizing references, and identifying new research opportunities.
 
-Biomedical research produces a rapidly growing volume of scientific publications, experimental data, and clinical information. Researchers often spend considerable time searching for relevant studies, comparing scientific findings, identifying research gaps, and organizing references.
+The main problems this project aims to address are:
 
-The proposed AI Research Assistant aims to make these activities more efficient by helping researchers access, organize, and critically evaluate scientific knowledge.
+- Difficulty finding relevant scientific publications.
+- Time-consuming literature reviews.
+- Challenges in comparing findings from different studies.
+- Difficulty identifying research gaps and potential hypotheses.
+- Increasing complexity of biomedical datasets.
 
-The main goal is to support evidence-based biomedical research while maintaining scientific accuracy, transparency, and human supervision.
+My motivation comes from my experience in biomedical research, medical biochemistry, and academic teaching. I believe that artificial intelligence can help researchers work more efficiently and improve access to scientific knowledge.
 
-## 3. Data and AI Techniques
+## How is it used?
 
-The proposed system could use several types of information:
+The proposed AI Research Assistant would be used by biomedical researchers, university academics, laboratory scientists, and postgraduate students.
 
-- Peer-reviewed scientific publications.
-- Public biomedical databases, such as PubMed.
+A typical workflow could include:
+
+1. The researcher enters a scientific question or research topic.
+2. The system searches relevant scientific publications.
+3. AI techniques help extract and summarize important findings.
+4. The system organizes the information and identifies relevant scientific evidence.
+5. The researcher evaluates the results and decides how to use them in their work.
+
+The system would be designed as a research-support tool, not as a replacement for scientific expertise or professional judgment.
+
+## Data sources and AI methods
+
+The project could use the following data sources:
+
+- PubMed and other scientific literature databases.
+- Peer-reviewed biomedical publications.
 - Open-access scientific datasets.
-- Anonymized and ethically approved experimental research data.
+- Public molecular and biological databases.
+- Ethically approved and anonymized experimental research data.
 
-Potential AI techniques include:
+Potential AI methods include:
 
-- **Natural Language Processing (NLP):** To understand scientific texts and extract relevant information.
-- **Machine Learning:** To identify patterns and relationships in biomedical datasets.
-- **Large Language Models (LLMs):** To summarize scientific publications and assist with research questions.
-- **Retrieval-Augmented Generation (RAG):** To generate answers grounded in retrieved scientific literature and provide references.
+- **Natural Language Processing (NLP):** Understanding scientific texts and extracting relevant information.
+- **Machine Learning (ML):** Identifying patterns and relationships in biomedical datasets.
+- **Large Language Models (LLMs):** Supporting scientific questions, summaries, and research planning.
+- **Retrieval-Augmented Generation (RAG):** Providing answers based on retrieved scientific publications and relevant references.
 
-These techniques would help researchers search scientific literature, compare findings, and organize research information.
+## Challenges
 
-## 4. Intended Users
-
-The proposed tool is intended for:
-
-- Biomedical researchers.
-- Medical and dental researchers.
-- University professors and academic staff.
-- PhD students and postgraduate students.
-- Research laboratories and scientific institutions.
-
-It could be particularly useful in areas such as molecular biology, biochemistry, pharmacology, cancer research, neuroscience, and translational medicine.
-
-## 5. Limitations and Ethical Considerations
-
-Despite its potential benefits, the proposed system would have several limitations:
+The project has several important limitations and challenges:
 
 - AI-generated information may contain errors or misleading interpretations.
-- Scientific databases may contain incomplete, outdated, or biased information.
-- AI models may reproduce biases present in their training data.
+- Scientific databases may contain incomplete or outdated information.
+- AI systems may reproduce biases present in their training data.
+- Access to some scientific publications may be restricted.
 - Patient confidentiality and data protection must be guaranteed.
-- Scientific findings must always be checked against original publications.
+- Scientific conclusions must always be verified using original publications.
 
-The system would not replace researchers, scientific peer review, or professional clinical judgment. All important scientific conclusions would require human verification.
+The tool would not replace researchers, peer review, or clinical judgment. Human supervision would remain essential.
 
-## 6. Future Developments
+## What next?
 
 Future development could include:
 
 1. Integration with PubMed and other scientific databases.
 2. Automated literature reviews and evidence mapping.
-3. Identification of potential research gaps and new scientific hypotheses.
-4. Analysis of experimental data from biomedical studies.
-5. Integration of molecular, cellular, and clinical research information.
+3. Identification of research gaps and potential scientific hypotheses.
+4. Analysis of experimental biomedical data.
+5. Support for molecular biology, biochemistry, pharmacology, cancer research, and neuroscience.
 6. Development of an interactive platform for collaborative scientific research.
 
-The long-term objective would be to create a reliable AI-assisted research environment that supports scientific discovery and interdisciplinary collaboration.
+The long-term goal is to develop a reliable AI-assisted research environment that supports biomedical discovery and interdisciplinary collaboration.
 
-## 7. Sources
+## Acknowledgments
 
-1. Araidy, S., Batshon, G., & Mirochnik, R. (2025). Artificial Intelligence Applications in Dentistry: A Systematic Review. *Oral, 5*(4), 90. https://doi.org/10.3390/oral5040090
+This project was developed as part of the Building AI course by the University of Helsinki and Reaktor.
 
-2. University of Helsinki. Elements of AI. https://www.elementsofai.com/
+Sources of inspiration and information:
 
-3. National Library of Medicine. PubMed. https://pubmed.ncbi.nlm.nih.gov/
+- University of Helsinki – Elements of AI: https://www.elementsofai.com/
+- National Library of Medicine – PubMed: https://pubmed.ncbi.nlm.nih.gov/
+- Araidy et al. (2025). Artificial Intelligence Applications in Dentistry: A Systematic Review. Oral, 5(4), 90. https://doi.org/10.3390/oral5040090
 
----
-
-**Project status:** Conceptual proposal for an AI-assisted biomedical research tool.
-
-**Author:** Mahdi Karimkhani
+This project is an original conceptual proposal. The scientific sources listed above are acknowledged for their contribution to the background and inspiration.
