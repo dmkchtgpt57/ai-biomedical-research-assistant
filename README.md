@@ -1,7 +1,12 @@
 # ai-biomedical-research-assistant
 AI for Biomedical Research
-# AI Research Assistant for Biomedical Science
+# AI Research Assistant for Biomedical Science ## Summary
 
+The AI Research Assistant for Biomedical Science is a proposed artificial intelligence tool designed to support biomedical researchers in scientific literature analysis, research planning, and evidence-based decision-making.
+
+The project explores the potential use of Natural Language Processing, Machine Learning, Large Language Models, and Retrieval-Augmented Generation to improve access to scientific knowledge, organize research findings, and support biomedical discovery.
+
+The tool is intended for biomedical researchers, university academics, and postgraduate students. It will assist scientific work but will not replace human expertise, critical evaluation, or scientific validation.
 ## 1. Project Name
 
 **AI Research Assistant for Biomedical Science**
